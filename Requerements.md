@@ -1,35 +1,34 @@
-● Processos Disk Nodes: se encargan de almacenar los archivos del usuario (bytes) y metadatos (database) asociados. El espacio de almacenamiento de los Disk Node esfijo e igual para todos. Estos procesos utilizan los siguientes parámetros de
-configuración:
+> ● Processos Disk Nodes: they are responsible for storing user files (bytes) and associated metadata (database). The storage space of the Disk Node is fixed and the same for all. These processes use the following parameters of
+> setting:
 
-○ IP/Port: Para comunicación con el Controller Node.
+> ○ IP / Port: For communication with the Controller Node.
 
-○ Path: Ruta donde se guardarán los datos.
+> ○ Path: Path where the data will be saved.
 
-● Los Disk Node representan un disco en la estructura RAID y cada uno utiliza un esquema Media Structure que almacena la siguiente información:
+> ● Disk Nodes represent a disk in the RAID structure and each one uses a Media Structure scheme that stores the following information:
 
-○ Libros. Son archivos que almacenan texto. Debe definir los tipos que van a utilizar.
+> ○ Books. They are files that store text. You must define the types to use.
 
-○ Metadata. Son los datos asociados a los archivos como el nombre, fecha de creación y propietario.
+> ○ Metadata. It is the data associated with the files such as the name, creation date and owner.
 
-● Controller Node: Este componente se encarga de gestionar el almacenamiento y lectura de los libros en el RAID. Las funciones específicas son:
+> ● Controller Node: This component is in charge of managing the storage and reading of the books in the RAID. The specific functions are:
 
-o Distribuir los fragmentos de los libros y los metadatos en el RAID. Esto implica que tanto los libros como los metadatos tienen que estar segmentados.
+> o Distribute the fragments of the books and the metadata in the RAID. This implies that both the books and the metadata have to be segmented.
 
-o Calcular la paridad de los bloques en el RAID para soportar la tolerancia a fallos, y utilizarla para obtener los libros aun cuando se pierda algún disco del RAID porque sale de operación.
+> o Calculate the parity of the blocks in the RAID to support fault tolerance, and use it to obtain the books even when some disk of the RAID is lost because it goes out of operation.
 
-o Controller Node indexa las ubicaciones de los libros.
+> o Controller Node indexes the book locations.
 
-o Obtener los libros y metadatos del RAID.
+> o Get the books and metadata from the RAID.
 
-o Este componente mantiene el registro y las direcciones de los nodos activos.
+> o This component maintains the registry and addresses of active nodes.
 
-o La información del controlador se almacena en una base de datos.
+> o Controller information is stored in a database.
 
-El sistema es escalable y es capaz de contar con n nodos. La comunicación entre ControllerNode (server) y saSEARCH (cliente) debe hacerse mediante mensajes comprimidos utilizando el algoritmo de Huffman (investigue sobre este algoritmo). La comunicación entre todos los elementos se realiza utilizando sockets UDP. saSEARCH es una aplicación cliente que se conecta a Controller Node para buscar los libros y metadatos en el RAID. Esta aplicación requiere ingresar las palabras del argumento de búsqueda y debe retornar la lista libros que coincidan con las palabras ingresadas usando
-como base los metadatos. Adicionalmente, de acuerdo con el resultado de la búsqueda debe mostrar el listado de los libros y desplegar su contenido cuando alguno de estos es seleccionado.
+> The system is scalable and is capable of having n nodes. Communication between ControllerNode (server) and saSEARCH (client) must be done via compressed messages using the Huffman algorithm (find out about this algorithm). Communication between all elements is done using UDP sockets. saSEARCH is a client application that connects to Controller Node to find the books and metadata on the RAID. This application requires entering the words of the search argument and must return the list of books that match the words entered using
 
-Mostrar el contenido de los archivos requiere utilizar la paridad para desplegar el libro,
-aunque alguno de los discos del RAID falle.
+> as a basis the metadata. Additionally, according to the search result, it must show the list of books and display their content when any of these are selected.
 
-Es importante indicar que no pueden utilizar bibliotecas ni frameworks. Todo debe ser
-programado por ustedes.
+> Displaying the contents of the files requires using parity to display the workbook, even if some of the RAID disks fail.
+
+> It is important to indicate that they cannot use libraries or frameworks. Everything must be programmed by you.
