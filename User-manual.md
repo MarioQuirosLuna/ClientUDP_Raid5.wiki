@@ -1,6 +1,6 @@
 When starting the client, the main window will be displayed.
 
-Click on RAID to open the menu. 
+Click on RAID 5 to open the menu. 
 
 ![](https://github.com/MarioQuirosLuna/ClientUDP_Raid5/blob/master/Assets/MainWindow.JPG)
 
