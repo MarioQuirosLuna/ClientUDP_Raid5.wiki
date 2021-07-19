@@ -1,32 +1,37 @@
-Al iniciar el cliente, se mostrara la ventana principal.
-Se debe dar click en RAID para abrir el menú.
+When starting the client, the main window will be displayed.
+
+Click on RAID to open the menu. 
 
 ![](https://github.com/MarioQuirosLuna/ClientUDP_Raid5/blob/master/Assets/MainWindow.JPG)
 
-Al entrar se vera la opción de la ventana de libros.
-Se debe dar click en esa opción.
+Upon entering you will see the option of the books window.
+
+You must click on that option.
 
 ![](https://github.com/MarioQuirosLuna/ClientUDP_Raid5/blob/master/Assets/MainWindowMenu.JPG)
 
-Al darle click, se abrirá la ventana con el menú.
-Si desea salir, de click en el botón EXIT.
+Clicking on it will open the window with the menu.
+
+If you want to exit, click on the EXIT button.
 
 ![](https://github.com/MarioQuirosLuna/ClientUDP_Raid5/blob/master/Assets/MenuExit.JPG)
 
-Si desea subir un archivo y enviárselo al servidor, se debe dar click en el botón Upload... y seleccionar el archivo.
+If you want to upload a file and send it to the server, you must click on the Upload button and select the file from the selector.
 
 ![](https://github.com/MarioQuirosLuna/ClientUDP_Raid5/blob/master/Assets/MenuUpload.JPG)
 
-En la tabla de la izquierda se ve los archivos existentes, y los que se envían al servidor.
+In the table on the left you can see the existing files, and those that are sent to the server.
 
 ![](https://github.com/MarioQuirosLuna/ClientUDP_Raid5/blob/master/Assets/menuTable.JPG)
 
-Si se desea filtar los archivos por nombre, se debe escribir en el espacio de abajo y darle click a Search File Name.
-Al darle click, en la tabla solamente se mostraran los nombres de los archivos que coincidan.
+If you want to filter the files by name, you must write in the space below and click on Search File Name.
+
+When you click, the table will only show the names of the files that match.
 
 ![](https://github.com/MarioQuirosLuna/ClientUDP_Raid5/blob/master/Assets/MenuFilter.JPG)
 
-Si se desea obtener el un archivo y visualizarlo, se debe escribir el nombre en el espacio mostrado y darle click al botón Get File.
-Al darle click, se mostrará parte del metadata (nombre y tamaño) y se mostrará el contenido del archivo.
+If you want to obtain a file and view it, you must write the name in the space shown and click the Get File button.
+
+When you click it, part of the metadata (name and size) and the content of the file will be displayed.
 
 ![](https://github.com/MarioQuirosLuna/ClientUDP_Raid5/blob/master/Assets/MenuShowFile.JPG)
